@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Phonetics</title><link rel="stylesheet" href="app.css"></head>
+<body>
+<header>
+  <div class="seg" id="langs" role="group" aria-label="Language">
+    <button data-l="fr">French</button><button data-l="de">German</button>
+  </div>
+</header>
+<main>
+  <section id="look">
+    <form id="f"><input id="q" type="search" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Word or phrase"></form>
+    <div id="sug"></div><div id="res" aria-live="polite"></div>
+  </section>
+  <section id="guide" hidden></section>
+  <section id="saved" hidden></section>
+</main>
+<nav>
+  <button data-t="look">Look up</button><button data-t="guide">Sounds</button><button data-t="saved">Saved</button>
+</nav>
+<div id="sheet" hidden><div class="panel" role="dialog" aria-label="Sound guide"></div></div>
+<div id="toast" role="status"></div>
+<script src="phonemes.js"></script><script src="core.js"></script><script src="online.js"></script><script src="app.js"></script>
+</body></html>

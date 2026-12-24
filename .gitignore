@@ -1,0 +1,6 @@
+build/
+assets/dict.db
+*.jks
+*.apk
+*.idsig
+__pycache__/
